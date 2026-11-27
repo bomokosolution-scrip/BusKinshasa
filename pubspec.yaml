@@ -1,13 +1,14 @@
 name: bus
 description: Bus Kinshasa
 publish_to: none
-version: 1.0.0+1
+version: 1.4.0+5
 environment:
   sdk: ">=3.0.0 <4.0.0"
 dependencies:
   flutter:
     sdk: flutter
   shared_preferences: ^2.2.0
+  audioplayers: ^6.0.0
 dev_dependencies:
   flutter_launcher_icons: ^0.14.1
 flutter_launcher_icons:
@@ -18,3 +19,14 @@ flutter:
   uses-material-design: true
   assets:
     - assets/icon.png
+    - assets/music.wav
+    - assets/horn.wav
+    - assets/crash.wav
+    - assets/coin.wav
+    - assets/pickup.wav
+    - assets/win.wav
+    - assets/lose.wav
+    - assets/rain.wav
+    - assets/chacha.wav
+    - assets/fanfare.wav
+    - assets/whistle.wav
